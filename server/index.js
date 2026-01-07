@@ -40,7 +40,7 @@ app.get('/api', (req, res) => {
 
 // Catch-all handler for any request that doesn't match an API route
 // Send back React's index.html file.
-app.get('*', (req, res) => {
+app.get('(.*)', (req, res) => {
   res.sendFile(path.join(__dirname, 'public', 'index.html'));
 });
 
