@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHub - Complete System User Manual</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.6;
+            color: #1f2937;
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px;
+            background-color: #f3f4f6;
+        }
+
+        .container {
+            background: white;
+            padding: 60px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Cover Page */
+        .cover {
+            text-align: center;
+            padding: 100px 0;
+            border-bottom: 2px solid #e5e7eb;
+            margin-bottom: 50px;
+        }
+
+        .logo {
+            font-size: 80px;
+            margin-bottom: 20px;
+            display: inline-block;
+        }
+
+        .title {
+            font-size: 48px;
+            font-weight: 800;
+            color: #2563eb;
+            margin: 0;
+        }
+
+        .subtitle {
+            font-size: 24px;
+            color: #6b7280;
+            margin-top: 10px;
+        }
+
+        /* content */
+        h1 {
+            color: #1e40af;
+            border-bottom: 3px solid #bfdbfe;
+            padding-bottom: 15px;
+            margin-top: 60px;
+        }
+
+        h2 {
+            color: #374151;
+            margin-top: 40px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .role-badge {
+            background: #2563eb;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.8em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Navigation/Communication Flow Diagrams */
+        .flow-diagram {
+            background: #f8fafc;
+            border: 1px dashed #cbd5e1;
+            padding: 20px;
+            border-radius: 8px;
+            margin: 20px 0;
+            font-family: monospace;
+            white-space: pre-wrap;
+        }
+
+        .note {
+            background-color: #eff6ff;
+            border-left: 5px solid #3b82f6;
+            padding: 20px;
+            margin: 20px 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #e5e7eb;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #f9fafb;
+        }
+
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            font-weight: bold;
+            transition: all 0.2s;
+        }
+
+        .print-btn:hover {
+            background-color: #1d4ed8;
+            transform: translateY(-2px);
+        }
+
+        @media print {
+            .print-btn {
+                display: none;
+            }
+
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                padding: 0;
+            }
+
+            .cover {
+                page-break-after: always;
+            }
+
+            h1 {
+                page-break-before: always;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <button class="print-btn" onclick="window.print()">🖨️ Download PDF / Print</button>
+
+    <div class="container">
+        <!-- Cover Page -->
+        <div class="cover">
+            <div class="logo">🏫</div>
+            <h1 class="title">EduHub System</h1>
+            <p class="subtitle">Complete User Manual & Communication Guide</p>
+            <p style="margin-top: 50px; color: #9ca3af;">For Administrators, Teachers, Students & Parents</p>
+        </div>
+
+        <!-- Table of Contents -->
+        <h2>Table of Contents</h2>
+        <ul>
+            <li>1. System Overview</li>
+            <li>2. How to Login</li>
+            <li>3. Super Admin Guide (The Owner)</li>
+            <li>4. School Admin Guide (The Principal)</li>
+            <li>5. Teacher Guide</li>
+            <li>6. Student Portal</li>
+            <li>7. Parent Portal & Monitoring</li>
+            <li>8. Communication Ecosystem</li>
+        </ul>
+
+        <!-- 1. Overview -->
+        <h1>1. System Overview</h1>
+        <p>EduHub is a comprehensive school management system designed to connect all stakeholders in the education
+            process using a single, unified platform.</p>
+        <div class="flow-diagram">
+            SUPER ADMIN (System Owner)
+            │
+            ├── Creates → SCHOOLS
+            │
+            └── Creates → SCHOOL ADMINS (Principals)
+            │
+            ├── Manages → TEACHERS
+            ├── Manages → CLASSES & TIMETABLES
+            └── Manages → STUDENTS & PARENTS
+        </div>
+
+        <!-- 2. Login -->
+        <h1>2. How to Login</h1>
+        <p>All users access the system through the same secure entry point.</p>
+        <ul>
+            <li><strong>URL:</strong> <code>http://localhost:5173/login</code> (or your domain)</li>
+            <li><strong>System Intelligence:</strong> The system automatically detects your role based on your
+                credentials and redirects you to the correct dashboard.</li>
+        </ul>
+
+        <!-- 3. Super Admin -->
+        <h1>3. Super Admin Guide <span class="role-badge" style="background:#1e293b">System Owner</span></h1>
+        <p><strong>Responsibility:</strong> Managing the entire platform, creating schools, and overseeing global
+            operations.</p>
+        <h3>Key Features:</h3>
+        <ul>
+            <li><strong>School Management:</strong> Add new schools to the platform.</li>
+            <li><strong>Global Users:</strong> View all users across all schools.</li>
+            <li><strong>Financial Overview:</strong> Track fees collected across all schools.</li>
+        </ul>
+
+        <!-- 4. School Admin -->
+        <h1>4. School Admin Guide <span class="role-badge" style="background:#2563eb">Principal</span></h1>
+        <p><strong>Responsibility:</strong> Day-to-day operations of a specific school.</p>
+        <h3>Features & How-to:</h3>
+        <table>
+            <tr>
+                <th>Feature</th>
+                <th>Action</th>
+            </tr>
+            <tr>
+                <td><strong>Teachers</strong></td>
+                <td>Add new teachers, assign them subjects, and manage their profiles.</td>
+            </tr>
+            <tr>
+                <td><strong>Students</strong></td>
+                <td>Register new students. <strong>Crucial:</strong> Enter the <em>Parent's Phone Number</em> here to
+                    automatically generate a Parent Account.</td>
+            </tr>
+            <tr>
+                <td><strong>Classes</strong></td>
+                <td>Create classes (e.g., Grade 1, Form 4) and assign Class Teachers.</td>
+            </tr>
+            <tr>
+                <td><strong>Timetable</strong></td>
+                <td>Create weekly schedules for each class.</td>
+            </tr>
+            <tr>
+                <td><strong>Discipline</strong></td>
+                <td>Log behavioral incidents (Mistakes, Severity, Action Taken) which are instantly visible to parents.
+                </td>
+            </tr>
+            <tr>
+                <td><strong>Announcements</strong></td>
+                <td>Post important news. (Future update: Notifications to parents).</td>
+            </tr>
+        </table>
+
+        <!-- 5. Teacher -->
+        <h1>5. Teacher Guide <span class="role-badge" style="background:#059669">Staff</span></h1>
+        <h3>Daily Tasks:</h3>
+        <ul>
+            <li><strong>Grading:</strong> Enter marks for exams and assignments. These updates are real-time.</li>
+            <li><strong>Attendance:</strong> Mark students present or absent. This calculates the percentage seen by
+                parents.</li>
+            <li><strong>Discipline:</strong> Report rigorous behavioral records.</li>
+        </ul>
+
+        <!-- 6. Parent Portal -->
+        <h1>6. Parent Portal <span class="role-badge" style="background:#0284c7">Family</span></h1>
+        <div class="note">
+            <strong>NEW FEATURE: Phone Login</strong><br>
+            Parents no longer need emails. They login using their <strong>Phone Number</strong>.
+        </div>
+        <h3>How Parents Use the System:</h3>
+        <ol>
+            <li><strong>Login:</strong> Enter Phone Number + Password (Default: <code>parent123</code>).</li>
+            <li><strong>Dashboard:</strong> Immediately see their child's profile.</li>
+            <li><strong>Multi-Child View:</strong> If a parent has 3 children in the school, they will see tabs for
+                <em>"Ahmed | Maryam | Khalid"</em> and can switch between them with one click.</li>
+        </ol>
+        <h3>What Parents See:</h3>
+        <ul>
+            <li>📊 <strong>Grades:</strong> Exam results as soon as teachers post them.</li>
+            <li>📅 <strong>Attendance:</strong> Live tracking (e.g., "85% Present").</li>
+            <li>⚠️ <strong>Discipline:</strong> Digital records of any incidents (Fighting, Lateness, etc.).</li>
+        </ul>
+
+        <!-- 8. Communication -->
+        <h1>7. Communication Flow</h1>
+        <p>How the system fosters communication without direct messaging:</p>
+
+        <h3>A. Academic Progress</h3>
+        <p><strong>Teacher inputs Grade</strong> ➡️ <strong>Database Updates</strong> ➡️ <strong>Parent sees immediately
+                on Mobile</strong></p>
+        <p><em>Benefit:</em> Parents don't need to wait for end-of-term report cards to know if a child is failing.</p>
+
+        <h3>B. Behavioral Issues</h3>
+        <p><strong>Admin Logs Incident</strong> ➡️ <strong>Parent Portal Updates</strong></p>
+        <p><em>Benefit:</em> Instant awareness of disciplinary actions (warnings, suspensions).</p>
+
+        <h3>C. Attendance</h3>
+        <p><strong>Teacher marks Absent</strong> ➡️ <strong>Parent Dashboard shows Drop in %</strong></p>
+
+        <hr>
+        <p style="text-align: center; margin-top: 50px; font-size: 0.9em; color: #6b7280;">
+            Generated by EduHub Management System<br>
+            © 2026 Balcad Sports & Education
+        </p>
+    </div>
+</body>
+
+</html>

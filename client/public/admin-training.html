@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHub Manager - Admin Training</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f9fafb;
+        }
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        h1, h2, h3 {
+            color: #1a56db;
+        }
+        h1 {
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+        h2 {
+            margin-top: 40px;
+            border-left: 5px solid #1a56db;
+            padding-left: 15px;
+            background-color: #eff6ff;
+            padding-top: 5px;
+            padding-bottom: 5px;
+        }
+        .note {
+            background-color: #fefce8;
+            border-left: 5px solid #eab308;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        .important {
+            background-color: #fef2f2;
+            border-left: 5px solid #ef4444;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+        ul {
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        code {
+            background-color: #f3f4f6;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #c026d3;
+        }
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #1a56db;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
+            font-weight: bold;
+        }
+        .print-btn:hover {
+            background-color: #1e40af;
+        }
+        @media print {
+            .print-btn {
+                display: none;
+            }
+            body {
+                background-color: white;
+                padding: 0;
+            }
+            .container {
+                box-shadow: none;
+                padding: 0;
+            }
+            a {
+                text-decoration: none;
+                color: #333;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-btn" onclick="window.print()">🖨️ Print / Save as PDF</button>
+
+    <div class="container">
+        <h1>🎓 EduHub Manager Training Guide</h1>
+        <p><strong>For School Administrators</strong></p>
+        
+        <p>Welcome to the comprehensive training guide for the EduHub School Management System. This document will walk you through the essential functions of your dashboard.</p>
+
+        <h2>1. System Overview</h2>
+        <h3>The Dashboard</h3>
+        <p>When you log in, you are greeted by the <strong>School Admin Dashboard</strong>. This is your command center.</p>
+        <ul>
+            <li><strong>Quick Stats</strong>: See total students, teachers, and alerts at a glance.</li>
+            <li><strong>Sidebar Navigation</strong>: All your tools are on the left.
+                <ul>
+                    <li><code>Teachers</code> & <code>Students</code>: People management.</li>
+                    <li><code>Classes</code>: Academic organization.</li>
+                    <li><code>Attendance</code> & <code>Discipline</code>: Daily tracking.</li>
+                    <li><code>Timetable</code>: Schedule management.</li>
+                    <li><code>Fees</code>: Financial records.</li>
+                </ul>
+            </li>
+        </ul>
+        <div class="note">
+            <strong>Note:</strong> Detailed settings for your school (name, logo) can be found in the <strong>Settings</strong> tab.
+        </div>
+
+        <h2>2. Managing People</h2>
+        <h3>Teachers</h3>
+        <ul>
+            <li><strong>View All</strong>: See a list of all staff members.</li>
+            <li><strong>Add Teacher</strong>: Click the "Add Teacher" button to onboard new staff.</li>
+            <li><strong>Assign Classes</strong>: Teachers are linked to classes in the Class Management section.</li>
+        </ul>
+
+        <h3>Students</h3>
+        <ul>
+            <li><strong>Enrollment</strong>: Add new students individually.</li>
+            <li><strong>Filtering</strong>: Easily find students by class or name.</li>
+            <li><strong>Profiles</strong>: Click on a student to see their full academic and discipline history.</li>
+        </ul>
+
+        <h2>3. Academic Structure</h2>
+        <h3>Classes</h3>
+        <ol>
+            <li>Go to <code>Classes</code>.</li>
+            <li>Create classes (e.g., "Form 1A", "Grade 5").</li>
+            <li><strong>Assign a Class Teacher</strong>: This gives that teacher special permissions for the class.</li>
+        </ol>
+
+        <h3>Timetable</h3>
+        <p>The schedule is crucial for daily flow.</p>
+        <ul>
+            <li>Timetables are organized by Class.</li>
+            <li>You can assign subjects and teachers to specific time slots.</li>
+            <li><em>Tip: Make sure your Classes are set up first!</em></li>
+        </ul>
+
+        <h2>4. Daily Operations: Discipline</h2>
+        <div class="important">
+            <strong>🚀 New Feature Alert!</strong> We have introduced a robust <strong>Discipline Tracking System</strong>.
+        </div>
+        <p><strong>How to use it:</strong></p>
+        <ol>
+            <li>Navigate to <strong>Discipline</strong> in the sidebar (look for the alert icon).</li>
+            <li>Click the red <strong>Add Record</strong> button.</li>
+            <li>Fill in the details:
+                <ul>
+                    <li><strong>Student</strong>: Select from the dropdown.</li>
+                    <li><strong>Mistake Type</strong>: e.g., Late, Fighting, Uniform.</li>
+                    <li><strong>Severity</strong>: Low, Medium, High.</li>
+                    <li><strong>Action Taken</strong>: e.g., Warning, Suspension.</li>
+                </ul>
+            </li>
+            <li>Records are saved permanently for parent reporting and admin review.</li>
+        </ol>
+
+        <h2>5. Daily Operations: Attendance</h2>
+        <h3>Taking Attendance</h3>
+        <ul>
+            <li>Navigate to <code>Attendance</code>.</li>
+            <li>Select a Class and Date.</li>
+            <li>Mark students as <strong>Present</strong>, <strong>Absent</strong>, <strong>Late</strong>, or <strong>Excused</strong>.</li>
+        </ul>
+        <h3>Reporting</h3>
+        <p>Attendance data feeds into student reports automatically, and parents can see this instantly on their portal.</p>
+
+        <h2>6. Communication & Finance</h2>
+        <h3>Announcements</h3>
+        <p>Broadcast messages to the whole school, specific classes, or just teachers. Useful for holiday notices or exam schedules.</p>
+
+        <h3>Fees Management</h3>
+        <ul>
+            <li><strong>Track Payments</strong>: Record fee payments against students.</li>
+            <li><strong>Status</strong>: See who is 'Paid', 'Pending', or 'Overdue' at a glance.</li>
+            <li><strong>Receipts</strong>: Generate simple digital records of transactions.</li>
+        </ul>
+
+        <hr style="margin: 40px 0; border: 0; border-top: 1px solid #ddd;">
+
+        <h3>Need Help?</h3>
+        <p>If you encounter technical issues, please contact the <strong>Super Admin</strong>.</p>
+        
+        <div class="note">
+            <strong>Your Credentials:</strong><br>
+            URL: <code>http://localhost:5173/login</code><br>
+            Email: <code>schooladmin@test.com</code><br>
+            Password: <code>admin123</code>
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduHub - Parent Portal Guide</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 40px 20px;
+            background-color: #f0fdf4;
+            /* Light green tint */
+        }
+
+        .container {
+            background: white;
+            padding: 50px;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid #16a34a;
+            /* Green top border */
+        }
+
+        h1,
+        h2,
+        h3 {
+            color: #15803d;
+            /* Green headings */
+        }
+
+        h1 {
+            border-bottom: 2px solid #bbf7d0;
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            margin-top: 40px;
+            background-color: #f0fdf4;
+            padding: 10px;
+            border-left: 5px solid #16a34a;
+            border-radius: 0 4px 4px 0;
+        }
+
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+
+        .step-number {
+            background-color: #16a34a;
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 15px;
+            flex-shrink: 0;
+        }
+
+        .note {
+            background-color: #eff6ff;
+            border-left: 5px solid #3b82f6;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        .alert {
+            background-color: #fef2f2;
+            border-left: 5px solid #ef4444;
+            padding: 15px;
+            margin: 20px 0;
+            border-radius: 4px;
+        }
+
+        code {
+            background-color: #f3f4f6;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: monospace;
+            color: #c026d3;
+        }
+
+        .print-btn {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background-color: #16a34a;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+            font-weight: bold;
+        }
+
+        .print-btn:hover {
+            background-color: #15803d;
+        }
+
+        @media print {
+            .print-btn {
+                display: none;
+            }
+
+            body {
+                background-color: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+                padding: 0;
+                border: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <button class="print-btn" onclick="window.print()">🖨️ Print Guide</button>
+
+    <div class="container">
+        <h1>👨‍👩‍👧‍👦 Parent Portal User Guide</h1>
+        <p>This guide explains how parents can access the EduHub system to monitor their child's progress, attendance,
+            and discipline.</p>
+
+        <h2>1. How to Login</h2>
+        <div class="step">
+            <div class="step-number">1</div>
+            <div>
+                <strong>Go to the Login Page</strong><br>
+                Visit the same login URL as staff: <code>http://localhost:5173/login</code>
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-number">2</div>
+            <div>
+                <strong>Enter Credentials</strong><br>
+                Use the valid email and password provided by the school administration.
+            </div>
+        </div>
+        <div class="step">
+            <div class="step-number">3</div>
+            <div>
+                <strong>Automatic Redirect</strong><br>
+                The system detects your role as "Parent" and automatically redirects you to the <strong>Parent
+                    Portal</strong>.
+            </div>
+        </div>
+
+        <h2>2. What You Can See</h2>
+
+        <h3>📊 Child Overview</h3>
+        <p>At the top of the portal, you will see your child's name and Roll Number.</p>
+
+        <h3>📅 Attendance Tracking</h3>
+        <p>You can see a live attendance percentage. This helps you ensure your child is attending classes regularly.
+        </p>
+
+        <h3>📝 Academic Performance (Grades)</h3>
+        <p>View marks obtained in various subjects. This section updates as soon as teachers enter new grades.</p>
+
+        <h3>⚠️ Discipline History</h3>
+        <p>This is a critical section for behavioral monitoring.</p>
+        <ul>
+            <li><strong>Incident Date</strong>: When it happened.</li>
+            <li><strong>Mistake Type</strong>: e.g., Late Arrival, Uniform Violation, etc.</li>
+            <li><strong>Severity</strong>: Marked as <span style="background:#fefce8; padding:2px">Low</span>, <span
+                    style="background:#ffedd5; padding:2px">Medium</span>, or <span
+                    style="background:#fee2e2; padding:2px">High</span>.</li>
+            <li><strong>Action Taken</strong>: Describes what the school did (e.g., Warning).</li>
+        </ul>
+
+        <h2>3. Important Questions</h2>
+
+        <div class="note">
+            <h3>🔑 How do I get an account?</h3>
+            <p><strong>Currently, Parent Accounts are issued manually by the School Administration.</strong></p>
+            <p>When you register your child, please provide your email address to the school admin to have your account
+                linked.</p>
+        </div>
+
+        <div class="alert">
+            <h3>Technical Support</h3>
+            <p>If you cannot login or see incorrect data, please contact the School Administration office immediately.
+            </p>
+        </div>
+
+        <hr style="margin-top: 50px; border:0; border-top:1px solid #eee;">
+        <p style="text-align: center; color: #888; font-size: 0.9em;">Generated by EduHub Management System</p>
+    </div>
+</body>
+
+</html>

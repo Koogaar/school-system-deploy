@@ -1,0 +1,32 @@
+[
+  {
+    "id": 3,
+    "name": "aweys diirane ",
+    "email": "islawyare10@gmail.com",
+    "role": "school_admin"
+  },
+  {
+    "id": 5,
+    "name": "Abdifitah Kogar",
+    "email": "abdifitah.kogar@gmail.com",
+    "role": "super_admin"
+  },
+  {
+    "id": 6,
+    "name": "mooja ",
+    "email": "admin@local.com",
+    "role": "teacher"
+  },
+  {
+    "id": 7,
+    "name": "Super Admin",
+    "email": "abdfitah.kogar@gmail.com",
+    "role": "super_admin"
+  },
+  {
+    "id": 8,
+    "name": "School Admin",
+    "email": "schooladmin@test.com",
+    "role": "school_admin"
+  }
+]

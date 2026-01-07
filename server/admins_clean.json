@@ -1,0 +1,9 @@
+[
+  {
+    "id": 14,
+    "name": "Test School Admin",
+    "email": "schooladmin@test.com",
+    "role": "school_admin",
+    "school_id": 4
+  }
+]
