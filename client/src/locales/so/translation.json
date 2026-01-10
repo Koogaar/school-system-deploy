@@ -1,0 +1,101 @@
+{
+    "nav": {
+        "dashboard": "Guddoomiye",
+        "schools": "Dugsiyada",
+        "students": "Ardayda",
+        "teachers": "Macalimiinta",
+        "classes": "Fasallada",
+        "attendance": "Soo-jeedka",
+        "grades": "Dhibcaha",
+        "fees": "Lacagaha",
+        "discipline": "Edebta",
+        "timetable": "Jadwalka",
+        "announcements": "Ogeysiisyada",
+        "parents": "Waalidiinta",
+        "settings": "Dejinta"
+    },
+    "auth": {
+        "login": "Gal",
+        "email": "Email ama Telefoon",
+        "password": "Erayga Sirta ah",
+        "loginButton": "Gal",
+        "welcome": "Ku soo dhawoow",
+        "noResponse": "Ma jiro jawaab server-ka. Ma shaqeynayaa?"
+    },
+    "common": {
+        "add": "Ku dar",
+        "edit": "Wax ka beddel",
+        "delete": "Tir",
+        "save": "Kaydi",
+        "cancel": "Jooji",
+        "search": "Raadi",
+        "filter": "Shaandhee",
+        "actions": "Ficillada",
+        "name": "Magaca",
+        "email": "Email",
+        "phone": "Telefoon",
+        "address": "Cinwaanka",
+        "date": "Taariikhda",
+        "status": "Xaalada",
+        "description": "Sharaxaad",
+        "submit": "Dir",
+        "close": "Xir",
+        "logout": "Ka bax"
+    },
+    "dashboard": {
+        "title": "Guddoomiye",
+        "totalStudents": "Wadarta Ardayda",
+        "totalTeachers": "Wadarta Macalimiinta",
+        "totalClasses": "Wadarta Fasallada",
+        "overview": "Dulmar guud"
+    },
+    "schools": {
+        "title": "Maamulka Dugsiyada",
+        "addSchool": "Ku dar Dugsi Cusub",
+        "schoolName": "Magaca Dugsiga",
+        "contactEmail": "Email-ka Xiriirka",
+        "contactPhone": "Telefoon-ka Xiriirka",
+        "totalSchools": "Wadarta Dugsiyada"
+    },
+    "students": {
+        "title": "Maamulka Ardayda",
+        "addStudent": "Ku dar Arday Cusub",
+        "studentName": "Magaca Ardayga",
+        "class": "Fasalka",
+        "parentInfo": "Macluumaadka Waalidiinta",
+        "enrollmentDate": "Taariikhda Diiwaangelinta"
+    },
+    "teachers": {
+        "title": "Maamulka Macalimiinta",
+        "addTeacher": "Ku dar Macalin Cusub",
+        "teacherName": "Magaca Macalinka",
+        "subject": "Maadada",
+        "assignedClasses": "Fasallada loo Xilsaaray"
+    },
+    "attendance": {
+        "title": "Soo-jeedka",
+        "markAttendance": "Calaamadee Soo-jeedka",
+        "present": "Joogto",
+        "absent": "Maqan",
+        "late": "Daahistay",
+        "excused": "Fasax leh",
+        "selectDate": "Dooro Taariikhda",
+        "selectClass": "Dooro Fasalka"
+    },
+    "grades": {
+        "title": "Maamulka Dhibcaha",
+        "addGrade": "Ku dar Dhibco",
+        "score": "Dhibcaha",
+        "term": "Semesterka",
+        "subject": "Maadada"
+    },
+    "fees": {
+        "title": "Maamulka Lacagaha",
+        "addFee": "Ku dar Lacag",
+        "amount": "Qaddarka",
+        "dueDate": "Taariikhda Bixinta",
+        "paid": "La bixiyay",
+        "pending": "Sugitaan",
+        "overdue": "Dib u dhacay"
+    }
+}

@@ -38,12 +38,6 @@ app.get('/api', (req, res) => {
   res.json({ message: 'Welcome to the School Management System API' });
 });
 
-// Catch-all handler for any request that doesn't match an API route
-// Send back React's index.html file.
-app.get('(.*)', (req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'index.html'));
-});
-
 app.listen(PORT, () => {
   console.log(`Server is running on port ${PORT}`);
   setInterval(() => {

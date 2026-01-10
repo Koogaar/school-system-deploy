@@ -1,0 +1,101 @@
+{
+    "nav": {
+        "dashboard": "لوحة التحكم",
+        "schools": "المدارس",
+        "students": "الطلاب",
+        "teachers": "المعلمون",
+        "classes": "الفصول",
+        "attendance": "الحضور",
+        "grades": "الدرجات",
+        "fees": "الرسوم",
+        "discipline": "الانضباط",
+        "timetable": "الجدول الزمني",
+        "announcements": "الإعلانات",
+        "parents": "أولياء الأمور",
+        "settings": "الإعدادات"
+    },
+    "auth": {
+        "login": "تسجيل الدخول",
+        "email": "البريد الإلكتروني أو رقم الهاتف",
+        "password": "كلمة المرور",
+        "loginButton": "دخول",
+        "welcome": "مرحبا بعودتك",
+        "noResponse": "لا توجد استجابة من الخادم. هل يعمل؟"
+    },
+    "common": {
+        "add": "إضافة",
+        "edit": "تعديل",
+        "delete": "حذف",
+        "save": "حفظ",
+        "cancel": "إلغاء",
+        "search": "بحث",
+        "filter": "تصفية",
+        "actions": "الإجراءات",
+        "name": "الاسم",
+        "email": "البريد الإلكتروني",
+        "phone": "الهاتف",
+        "address": "العنوان",
+        "date": "التاريخ",
+        "status": "الحالة",
+        "description": "الوصف",
+        "submit": "إرسال",
+        "close": "إغلاق",
+        "logout": "تسجيل الخروج"
+    },
+    "dashboard": {
+        "title": "لوحة التحكم",
+        "totalStudents": "إجمالي الطلاب",
+        "totalTeachers": "إجمالي المعلمين",
+        "totalClasses": "إجمالي الفصول",
+        "overview": "نظرة عامة"
+    },
+    "schools": {
+        "title": "إدارة المدارس",
+        "addSchool": "إضافة مدرسة جديدة",
+        "schoolName": "اسم المدرسة",
+        "contactEmail": "البريد الإلكتروني للتواصل",
+        "contactPhone": "هاتف التواصل",
+        "totalSchools": "إجمالي المدارس"
+    },
+    "students": {
+        "title": "إدارة الطلاب",
+        "addStudent": "إضافة طالب جديد",
+        "studentName": "اسم الطالب",
+        "class": "الفصل",
+        "parentInfo": "معلومات ولي الأمر",
+        "enrollmentDate": "تاريخ التسجيل"
+    },
+    "teachers": {
+        "title": "إدارة المعلمين",
+        "addTeacher": "إضافة معلم جديد",
+        "teacherName": "اسم المعلم",
+        "subject": "المادة",
+        "assignedClasses": "الفصول المخصصة"
+    },
+    "attendance": {
+        "title": "تتبع الحضور",
+        "markAttendance": "تسجيل الحضور",
+        "present": "حاضر",
+        "absent": "غائب",
+        "late": "متأخر",
+        "excused": "متعذر",
+        "selectDate": "اختر التاريخ",
+        "selectClass": "اختر الفصل"
+    },
+    "grades": {
+        "title": "إدارة الدرجات",
+        "addGrade": "إضافة درجة",
+        "score": "الدرجة",
+        "term": "الفصل الدراسي",
+        "subject": "المادة"
+    },
+    "fees": {
+        "title": "إدارة الرسوم",
+        "addFee": "إضافة رسوم",
+        "amount": "المبلغ",
+        "dueDate": "تاريخ الاستحقاق",
+        "paid": "مدفوع",
+        "pending": "معلق",
+        "overdue": "متأخر"
+    }
+}

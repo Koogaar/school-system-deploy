@@ -1,38 +1,41 @@
-const sqlite3 = require('sqlite3').verbose();
-const path = require('path');
-const util = require('util');
+const mysql = require('mysql2/promise');
+require('dotenv').config();
 
-const dbPath = path.resolve(__dirname, '..', 'school.sqlite');
-
-const db = new sqlite3.Database(dbPath, (err) => {
-    if (err) {
-        console.error('Could not connect to database', err);
-    } else {
-        console.log('Connected to SQLite database');
-    }
+// Create MySQL connection pool
+const pool = mysql.createPool({
+    uri: process.env.DATABASE_URL,
+    waitForConnections: true,
+    connectionLimit: 10,
+    queueLimit: 0
 });
 
-// Wrap db.all and db.run to return promises compatible with our controllers
-db.query = (sql, params = []) => {
-    return new Promise((resolve, reject) => {
-        // Determine if it's a SELECT or a modifying query
-        const method = sql.trim().toUpperCase().startsWith('SELECT') ? 'all' : 'run';
-
-        db[method](sql, params, function (err, rows) {
-            if (err) {
-                reject(err);
-            } else {
-                if (method === 'run') {
-                    // For checking insertId, etc.
-                    // In sqlite3 'this' contains lastID and changes
-                    resolve([{ insertId: this.lastID, affectedRows: this.changes }]);
-                } else {
-                    // For SELECT, return [rows] to match mysql2 destructuring const [rows] = await...
-                    resolve([rows]);
-                }
-            }
-        });
+// Test connection
+pool.getConnection()
+    .then(connection => {
+        console.log('Connected to MySQL database');
+        connection.release();
+    })
+    .catch(err => {
+        console.error('Could not connect to MySQL database', err);
     });
+
+// Wrap pool.query to match existing API
+const db = {
+    query: async (sql, params = []) => {
+        try {
+            const [rows] = await pool.execute(sql, params);
+
+            // For INSERT queries, return insertId
+            if (sql.trim().toUpperCase().startsWith('INSERT')) {
+                return [{ insertId: rows.insertId, affectedRows: rows.affectedRows }];
+            }
+
+            // For SELECT queries, return rows
+            return [rows];
+        } catch (error) {
+            throw error;
+        }
+    }
 };
 
 module.exports = db;

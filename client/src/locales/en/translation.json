@@ -1,0 +1,101 @@
+{
+    "nav": {
+        "dashboard": "Dashboard",
+        "schools": "Schools",
+        "students": "Students",
+        "teachers": "Teachers",
+        "classes": "Classes",
+        "attendance": "Attendance",
+        "grades": "Grades",
+        "fees": "Fees",
+        "discipline": "Discipline",
+        "timetable": "Timetable",
+        "announcements": "Announcements",
+        "parents": "Parents",
+        "settings": "Settings"
+    },
+    "auth": {
+        "login": "Login",
+        "email": "Email or Phone Number",
+        "password": "Password",
+        "loginButton": "Login",
+        "welcome": "Welcome Back",
+        "noResponse": "No response from server. Is it running?"
+    },
+    "common": {
+        "add": "Add",
+        "edit": "Edit",
+        "delete": "Delete",
+        "save": "Save",
+        "cancel": "Cancel",
+        "search": "Search",
+        "filter": "Filter",
+        "actions": "Actions",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "address": "Address",
+        "date": "Date",
+        "status": "Status",
+        "description": "Description",
+        "submit": "Submit",
+        "close": "Close",
+        "logout": "Logout"
+    },
+    "dashboard": {
+        "title": "Dashboard",
+        "totalStudents": "Total Students",
+        "totalTeachers": "Total Teachers",
+        "totalClasses": "Total Classes",
+        "overview": "Overview"
+    },
+    "schools": {
+        "title": "Schools Management",
+        "addSchool": "Add New School",
+        "schoolName": "School Name",
+        "contactEmail": "Contact Email",
+        "contactPhone": "Contact Phone",
+        "totalSchools": "Total Schools"
+    },
+    "students": {
+        "title": "Students Management",
+        "addStudent": "Add New Student",
+        "studentName": "Student Name",
+        "class": "Class",
+        "parentInfo": "Parent Information",
+        "enrollmentDate": "Enrollment Date"
+    },
+    "teachers": {
+        "title": "Teachers Management",
+        "addTeacher": "Add New Teacher",
+        "teacherName": "Teacher Name",
+        "subject": "Subject",
+        "assignedClasses": "Assigned Classes"
+    },
+    "attendance": {
+        "title": "Attendance Tracking",
+        "markAttendance": "Mark Attendance",
+        "present": "Present",
+        "absent": "Absent",
+        "late": "Late",
+        "excused": "Excused",
+        "selectDate": "Select Date",
+        "selectClass": "Select Class"
+    },
+    "grades": {
+        "title": "Grades Management",
+        "addGrade": "Add Grade",
+        "score": "Score",
+        "term": "Term",
+        "subject": "Subject"
+    },
+    "fees": {
+        "title": "Fee Management",
+        "addFee": "Add Fee",
+        "amount": "Amount",
+        "dueDate": "Due Date",
+        "paid": "Paid",
+        "pending": "Pending",
+        "overdue": "Overdue"
+    }
+}
